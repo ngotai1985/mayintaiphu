@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MayInTaiPhu - Đổ mực & Sửa máy in tại Hà Nội</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>MayInTaiPhu</h1>
+      <nav>
+        <a href="index.html">Trang chủ</a>
+        <a href="about.html">Giới thiệu</a>
+        <a href="services.html">Dịch vụ</a>
+        <a href="pricing.html">Bảng giá</a>
+        <a href="blog.html">Tin tức</a>
+        <a href="contact.html">Liên hệ</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h2>Đổ mực & Sửa máy in chuyên nghiệp tại Hà Nội</h2>
+      <p>Dịch vụ nhanh chóng, uy tín, giá hợp lý – Phục vụ tại nhà và văn phòng.</p>
+      <a href="contact.html" class="btn">Liên hệ ngay</a>
+    </div>
+  </section>
+
+  <section class="services">
+    <div class="container">
+      <h3>Dịch vụ nổi bật</h3>
+      <div class="grid">
+        <div class="card">
+          <h4>Đổ mực máy in tận nơi</h4>
+          <p>Phục vụ nhanh trong 30 phút, sử dụng mực chính hãng, đảm bảo bản in sắc nét.</p>
+        </div>
+        <div class="card">
+          <h4>Sửa chữa máy in</h4>
+          <p>Khắc phục mọi lỗi máy in: kẹt giấy, mờ, lem mực, báo lỗi...</p>
+        </div>
+        <div class="card">
+          <h4>Bảo trì định kỳ</h4>
+          <p>Giúp máy in hoạt động ổn định, giảm chi phí và tăng tuổi thọ thiết bị.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>📍 Số 2, ngách 1, ngõ 58, Nguyễn Đổng Chi, Cầu Diễn, Từ Liêm, Hà Nội</p>
+      <p>📞 0823 158 686</p>
+      <p>© 2025 MayInTaiPhu</p>
+    </div>
+  </footer>
+</body>
+</html>
